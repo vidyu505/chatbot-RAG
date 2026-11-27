@@ -1,0 +1,30 @@
+
+# Python environment
+venv/
+botenv/
+env/
+__pycache__/
+*.py[cod]
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# Uploaded files and generated data
+uploads/
+*.wav
+*.mp3
+*.m4a
+*.webm
+
+# Logs
+*.log
+
+# Test/cache files
+.pytest_cache/
+.mypy_cache/

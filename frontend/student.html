@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oak Chat - Student Dashboard</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+    <header class="dashboard-header">
+        <h1>Oak Chat</h1>
+        <h2>Student Dashboard</h2>
+
+        <div>
+            <button id="newChatBtn">+ New Chat</button>
+            <button id="logoutBtn">Logout</button>
+            <button id="historyBtn">Chat History</button>
+        </div>
+    </header>
+
+    <main class="student-layout">
+
+        <!-- LEFT SIDE: CHAT HISTORY -->
+        <aside id="historySidebar" class="history-sidebar hidden">
+</aside>
+
+
+        <!-- RIGHT SIDE: CHAT AREA -->
+        <section class="chat-section">
+            <!-- Messages appear here -->
+            <div id="chatContainer" class="chat-container">
+
+                <div class="message assistant">
+                    Hello! Ask me a question using text or voice.
+                </div>
+
+            </div>
+
+
+            <!-- TEXT INPUT -->
+            <div class="text-input-area">
+
+                <input
+                    type="text"
+                    id="questionInput"
+                    placeholder="Type your question..."
+                >
+
+                <button id="sendBtn">Send</button>
+
+            </div>
+
+
+            <!-- VOICE INPUT -->
+            <div class="voice-input-area">
+
+                <button id="recordBtn">Start Recording</button>
+
+                <button id="stopBtn" disabled>
+                    Stop Recording
+                </button>
+
+                <p id="voiceStatus"></p>
+
+            </div>
+
+
+            <!-- AUDIO RESPONSE -->
+            <div class="audio-response-area">
+
+                <audio id="audioPlayer" controls hidden></audio>
+
+            </div>
+
+
+            <p id="status"></p>
+
+        </section>
+
+    </main>
+
+    <script src="/static/student.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oak Chat</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- Login Section -->
+        <section id="loginSection" class="login-card">
+
+            <h1>Oak Chat</h1>
+            <p class="subtitle">Your AI Learning Assistant</p>
+
+            <h2>Student Login</h2>
+
+            <form id="loginForm">
+
+                <div class="form-group">
+                    <label for="username">Email</label>
+                    <input
+                        type="email"
+                        id="username"
+                        placeholder="Enter your email"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input
+                        type="password"
+                        id="password"
+                        placeholder="Enter your password"
+                        required
+                    >
+                </div>
+
+                <button type="submit" id="loginBtn">
+                    Login
+                </button>
+
+                <p id="loginMessage"></p>
+
+            </form>
+        </section>
+
+
+        <!-- Chat Section -->
+        <section id="chatSection" hidden>
+
+            <header>
+                <h1>Oak Chat</h1>
+                <p>Your AI Learning Assistant</p>
+                <button type="button" id="logoutBtn">Logout</button>
+            </header>
+
+            <div class="chat-container" id="chatContainer">
+                <div class="message assistant">
+                    Hello! Ask me a question using text or voice.
+                </div>
+            </div>
+
+            <div class="input-area">
+                <input
+                    type="text"
+                    id="questionInput"
+                    placeholder="Type your question..."
+                >
+
+                <button type="button" id="sendBtn">Send</button>
+                <button type="button" id="recordBtn">🎤 Record</button>
+                <button type="button" id="stopBtn" disabled>Stop</button>
+            </div>
+
+            <div class="controls">
+                <button type="button" id="newChatBtn">New Chat</button>
+                <span id="status"></span>
+            </div>
+
+            <audio id="audioPlayer" controls></audio>
+
+        </section>
+
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>

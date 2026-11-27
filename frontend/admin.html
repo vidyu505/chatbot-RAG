@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oak Chat - Admin Dashboard</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Oak Chat</h1>
+        <h2>Admin Dashboard</h2>
+        <button id="logoutBtn">Logout</button>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>Upload Study Material</h2>
+
+            <form id="uploadForm">
+
+                <label for="standardId">Standard ID</label>
+                <input
+                    type="number"
+                    id="standardId"
+                    name="standard_id"
+                    min="1"
+                    required
+                >
+
+                <label for="subjectId">Subject ID</label>
+                <input
+                    type="number"
+                    id="subjectId"
+                    name="subject_id"
+                    min="1"
+                    required
+                >
+
+                <label for="pdfFile">Select PDF</label>
+                <input
+                    type="file"
+                    id="pdfFile"
+                    name="uploaded_file"
+                    accept=".pdf,application/pdf"
+                    required
+                >
+
+                <button type="submit" id="uploadBtn">
+                    Upload PDF
+                </button>
+
+            </form>
+
+            <p id="uploadStatus"></p>
+
+        </section>
+
+    </main>
+
+    <script src="/static/admin.js"></script>
+
+</body>
+</html>
