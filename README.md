@@ -31,7 +31,7 @@ Technologies :
 Admin can upload PDF documents for a particular standard and subject.
 
 ![Admin Landing](screenshots/admin_landing.png)
-![File Upload - Embeddings Generation Success] (screenshots/fileupload_success.png)
+![File Upload - Embeddings Generation Success](screenshots/fileupload_success.png)
 
 ### 3. Student Pages
 
